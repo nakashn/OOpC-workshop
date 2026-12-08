@@ -1,0 +1,14 @@
+/Users/akashadhikari/Desktop/w6/OopW/bin/Debug/net10.0/OopW
+/Users/akashadhikari/Desktop/w6/OopW/bin/Debug/net10.0/OopW.deps.json
+/Users/akashadhikari/Desktop/w6/OopW/bin/Debug/net10.0/OopW.runtimeconfig.json
+/Users/akashadhikari/Desktop/w6/OopW/bin/Debug/net10.0/OopW.dll
+/Users/akashadhikari/Desktop/w6/OopW/bin/Debug/net10.0/OopW.pdb
+/Users/akashadhikari/Desktop/w6/OopW/obj/Debug/net10.0/OopW.GeneratedMSBuildEditorConfig.editorconfig
+/Users/akashadhikari/Desktop/w6/OopW/obj/Debug/net10.0/OopW.AssemblyInfoInputs.cache
+/Users/akashadhikari/Desktop/w6/OopW/obj/Debug/net10.0/OopW.AssemblyInfo.cs
+/Users/akashadhikari/Desktop/w6/OopW/obj/Debug/net10.0/OopW.csproj.CoreCompileInputs.cache
+/Users/akashadhikari/Desktop/w6/OopW/obj/Debug/net10.0/OopW.dll
+/Users/akashadhikari/Desktop/w6/OopW/obj/Debug/net10.0/refint/OopW.dll
+/Users/akashadhikari/Desktop/w6/OopW/obj/Debug/net10.0/OopW.pdb
+/Users/akashadhikari/Desktop/w6/OopW/obj/Debug/net10.0/OopW.genruntimeconfig.cache
+/Users/akashadhikari/Desktop/w6/OopW/obj/Debug/net10.0/ref/OopW.dll
